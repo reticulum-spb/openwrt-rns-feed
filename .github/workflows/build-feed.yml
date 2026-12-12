@@ -16,8 +16,8 @@ concurrency:
   cancel-in-progress: true
 
 env:
-  OPENWRT_VERSION: 25.12.5
-  RUST_VERSION: 1.94.0
+  OPENWRT_VERSION: 25.12.6
+  RUST_VERSION: 1.100.1
   FEED_NAME: rns
   BUILDER_IMAGE: ghcr.io/reticulum-spb/openwrt-rns-sdk-rust
   PACKAGES: >-
@@ -40,10 +40,10 @@ jobs:
       max-parallel: 4
       matrix:
         include:
-          - target: bcm27xx-bcm2710
-            package_arch: aarch64_cortex-a53
-            openwrt_build_dir: target-aarch64_cortex-a53_musl
-            rust_target: aarch64-unknown-linux-musl
+#          - target: bcm27xx-bcm2710
+#            package_arch: aarch64_cortex-a53
+#            openwrt_build_dir: target-aarch64_cortex-a53_musl
+#            rust_target: aarch64-unknown-linux-musl
 
           - target: rockchip-armv8
             package_arch: aarch64_generic

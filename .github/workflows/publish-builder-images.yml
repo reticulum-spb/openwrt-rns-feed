@@ -19,8 +19,8 @@ concurrency:
   cancel-in-progress: true
 
 env:
-  OPENWRT_VERSION: 25.12.5
-  RUST_VERSION: 1.94.0
+  OPENWRT_VERSION: 25.12.6
+  RUST_VERSION: 1.100.1
   BUILDER_IMAGE: ghcr.io/reticulum-spb/openwrt-rns-sdk-rust
 
 jobs:

@@ -27,6 +27,8 @@ include $(TOPDIR)/feeds/packages/lang/rust/rust-package.mk
 
 CARGO_PKG_PROFILE:=release
 CARGO_PKG_CONFIG_VARS += CARGO_TARGET_DIR=$(BUILD_DIR)/rns-cargo-target
+CARGO_PKG_CONFIG_VARS += CARGO_PROFILE_RELEASE_LTO=thin
+CARGO_PKG_CONFIG_VARS += CARGO_PROFILE_RELEASE_CODEGEN_UNITS=16
 
 define Download/rsreticulum
   URL:=https://codeload.github.com/reticulum-spb/rsReticulum/tar.gz/$(RSRETICULUM_VERSION)?

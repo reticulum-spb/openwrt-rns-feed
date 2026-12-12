@@ -1,7 +1,7 @@
 include $(TOPDIR)/rules.mk
 
 PKG_NAME:=reticulum
-PKG_VERSION:=1.0.0
+PKG_VERSION:=1.6.2
 PKG_RELEASE:=1
 
 PKG_MAINTAINER:=RNS Gate
@@ -50,7 +50,7 @@ if [ "$$PKG_UPGRADE" != "1" ]; then
 	done
 fi
 [ -n "$$IPKG_INSTROOT" ] && exit 0
-python3 -m pip --disable-pip-version-check install --no-cache-dir --index-url https://pypi.org/simple rns
+python3 -m pip --disable-pip-version-check install --upgrade --no-cache-dir --index-url https://pypi.org/simple rns==$(PKG_VERSION)
 endef
 
 define Package/reticulum/prerm
